@@ -1,22 +1,28 @@
 # Inspeção Aberta
 
-Prova de conceito (POC) com os dados públicos de condenação da inspeção federal (PGA-SIGSIF/MAPA) para suínos, organizados em um mapa interativo e em gráficos de barras.
+Prova de conceito (POC) com os dados públicos de condenação da inspeção federal (PGA-SIGSIF/MAPA) para suínos e aves, organizados em mapas interativos e em gráficos de barras.
 
-**Acesse a página:** https://tropicai-research.github.io/inspecao-aberta/
+**Acesse as páginas:**
+
+- Suínos: https://tropicai-research.github.io/inspecao-aberta/
+- Aves: https://tropicai-research.github.io/inspecao-aberta/aves.html
+
+O seletor Suínos | Aves no cabeçalho alterna entre os dois mapas.
 
 ## O que a página mostra
 
-- **Mapa:** estabelecimentos com SIF que abatem suínos, posicionados pelo endereço do CNPJ na Receita Federal. O tamanho e a cor de cada ponto indicam a quantidade desviada no filtro atual. Clicando em um ponto, abre o detalhamento do estabelecimento.
+- **Mapa:** estabelecimentos com SIF que abatem a espécie (suínos ou aves), posicionados pelo endereço do CNPJ na Receita Federal. O tamanho e a cor de cada ponto indicam a quantidade desviada no filtro atual. Clicando em um ponto, abre o detalhamento do estabelecimento.
 - **Barras:** ocorrências por mês empilhadas por destino (condenado, reaproveitado, liberado e outros), os principais diagnósticos e os estados com mais ocorrências.
 - **Filtros:** região, UF, busca por nome ou município, período, parte do animal, diagnóstico e destinos. Os filtros valem para o mapa, para as barras e para o relatório que pode ser baixado ou impresso.
 
-Os dados cobrem de janeiro de 2024 a julho de 2026. Julho de 2026 está incompleto, porque a coleta foi feita no meio do mês.
+Os dados cobrem de fevereiro de 2021 (início da consulta pública) a setembro de 2026. Em aves entram frango, galinha, galo, pato e peru. Os meses mais recentes ainda podem crescer, porque os lançamentos continuam chegando depois do fechamento do mês.
 
 ## Cuidados na leitura
 
 - A quantidade se refere a partes ou carcaças afetadas lançadas no sistema. Uma mesma carcaça com mais de um diagnóstico pode ser contada mais de uma vez.
 - A coluna "UF" do SIGSIF não foi usada para posicionar os pontos, porque a documentação oficial não deixa claro se ela indica o estado do estabelecimento ou a procedência dos animais.
-- Foram retirados 65 registros com diagnósticos incompatíveis com a espécie, como doenças de aves, equinos, ovinos e pescado lançadas em suínos.
+- Foram retirados registros com diagnósticos incompatíveis com a espécie: 93 em suínos (doenças de aves, equinos, ovinos e pescado) e 92 em aves (arterite viral equina, pescado, lagomorfos, Brucella abortus, septicemia hemorrágica bovina e até peste suína africana lançadas em frango, galinha e peru).
+- Em aves, a quantidade mensal sobe de cerca de 40 milhões para cerca de 60 milhões entre meados de 2022 e o início de 2023. Ainda não foi verificado se isso vem de mais estabelecimentos lançando dados ou de mudança na forma de registro.
 
 ## Fontes de dados
 
