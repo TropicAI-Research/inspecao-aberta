@@ -21,7 +21,9 @@ Os dados cobrem de fevereiro de 2021 (início da consulta pública) a setembro d
 
 - A quantidade se refere a partes ou carcaças afetadas lançadas no sistema. Uma mesma carcaça com mais de um diagnóstico pode ser contada mais de uma vez.
 - A coluna "UF" do SIGSIF não foi usada para posicionar os pontos, porque a documentação oficial não deixa claro se ela indica o estado do estabelecimento ou a procedência dos animais.
-- Foram retirados registros com diagnósticos incompatíveis com a espécie: 93 em suínos (doenças de aves, equinos, ovinos e pescado) e 92 em aves (arterite viral equina, pescado, lagomorfos, Brucella abortus, septicemia hemorrágica bovina e até peste suína africana lançadas em frango, galinha e peru).
+- Foram retirados registros incompatíveis com a espécie, para que cada mapa mostre só diagnósticos e partes do corpo da própria espécie:
+  - suínos: 93 registros com diagnósticos de aves, equinos, ovinos e pescado, e 22 com a parte "carcaça parcial (aves)";
+  - aves: 92 registros com diagnósticos de outras espécies (arterite viral equina, pescado, lagomorfos, Brucella abortus, septicemia hemorrágica bovina e até peste suína africana lançadas em frango, galinha e peru) e 111 com partes de mamífero (quarto dianteiro e traseiro, paleta, vergalho, diafragma, lábios, orelha, útero, urina e pleura).
 - Em aves, a quantidade mensal sobe de cerca de 40 milhões para cerca de 60 milhões entre meados de 2022 e o início de 2023. Ainda não foi verificado se isso vem de mais estabelecimentos lançando dados ou de mudança na forma de registro.
 
 ## Fontes de dados
